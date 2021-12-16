@@ -2,4 +2,4 @@ Welcome to the FormularioMiCab wiki!
 ## Hola
 
 
-## Mayor info : 
+## Mayor info : [About](About)
